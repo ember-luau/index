@@ -306,3 +306,35 @@ version = "0.4.1"
 index = "https://github.com/UpliftGames/wally-index"
 name = "pepeeltoro41/ui-labs"
 version = "2.4.2"
+
+["0.6.0 roblox"]
+description = "A state handler for Vide that lets you build UI components with states, and change their properties as the state changes."
+download = "https://cdn.emberpm.dev/idemandsky/videstate/0.6.0.tar.gz"
+homepage = "https://idemandsky.github.io/VideState/"
+name = "idemandsky/videstate"
+published_at = "2026-11-28T23:38:46Z"
+published_by = "iDemandSky"
+repository = "https://github.com/iDemandSky/VideState"
+sha256 = "86f81c3655d702238dd2a99cefeb3ca06cbfd264bab91c4f00234038ae3a23be"
+size = 58245
+target = "roblox"
+type = "roblox"
+version = "0.6.0"
+
+["0.6.0 roblox".dependencies.Typed]
+name = "typed/core"
+version = "^0.9.2"
+
+["0.6.0 roblox".dependencies.TypedCore]
+name = "typed/engine"
+version = "^0.1.0"
+
+["0.6.0 roblox".dependencies.Vide]
+index = "https://github.com/UpliftGames/wally-index"
+name = "centau/vide"
+version = "0.4.1"
+
+["0.6.0 roblox".dev-dependencies.ui-labs]
+index = "https://github.com/UpliftGames/wally-index"
+name = "pepeeltoro41/ui-labs"
+version = "2.4.2"
