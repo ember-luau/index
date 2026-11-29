@@ -2,6 +2,7 @@
 description = "The state engine of VideState for Vide: rules, handlers, state transitions, debugging, and testing tools."
 download = "https://cdn.emberpm.dev/videstate/engine/0.1.0.tar.gz"
 homepage = "https://idemandsky.github.io/VideState/"
+logo = "https://cdn.emberpm.dev/videstate/engine/0.1.0.logo.f90fa427affab6f2.png"
 name = "videstate/engine"
 published_at = "2026-11-29T11:58:55Z"
 published_by = "iDemandSky"
