@@ -344,6 +344,7 @@ name = "pepeeltoro41/ui-labs"
 version = "2.4.2"
 
 ["0.7.0 roblox"]
+deprecated = "0.8.0 moves the schema builders to VideState.schemas and the rule functions to VideState.rules, and rules take a rule schema. Upgrade to 0.8.0. The changes are listed at https://idemandsky.github.io/VideState/versions/migration"
 description = "A state handler for Vide that lets you build UI components with states, and change their properties as the state changes."
 download = "https://cdn.emberpm.dev/idemandsky/videstate/0.7.0.tar.gz"
 homepage = "https://idemandsky.github.io/VideState/"
