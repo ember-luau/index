@@ -12,3 +12,18 @@ size = 17676
 target = "roblox"
 type = "roblox"
 version = "0.1.0"
+
+["0.2.0 roblox"]
+description = "The easings and tween settings of VideState: bezier, spring, bounce, custom easings, and checked tween settings. It has no dependencies."
+download = "https://cdn.emberpm.dev/videstate/core/0.2.0.tar.gz"
+homepage = "https://idemandsky.github.io/VideState/"
+logo = "https://cdn.emberpm.dev/videstate/core/0.2.0.logo.png"
+name = "videstate/core"
+published_at = "2026-12-01T00:38:27Z"
+published_by = "iDemandSky"
+repository = "https://github.com/iDemandSky/VideState"
+sha256 = "18259b06a3c4f0011f187975ced5b723d0159c9571bfb7909e9637a25e8926c2"
+size = 31531
+target = "roblox"
+type = "roblox"
+version = "0.2.0"
