@@ -1,4 +1,5 @@
 ["0.1.0 roblox"]
+deprecated = "0.2.0 moves the rule functions into rules (rules.dynamic, rules.static, rules.extendDynamic, rules.extendStatic) and takes rule schemas. Upgrade to 0.2.0."
 description = "The state engine of VideState for Vide: rules, handlers, state transitions, debugging, and testing tools."
 download = "https://cdn.emberpm.dev/videstate/engine/0.1.0.tar.gz"
 homepage = "https://idemandsky.github.io/VideState/"
