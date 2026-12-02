@@ -72,3 +72,36 @@ version = "0.4.1"
 index = "https://github.com/UpliftGames/wally-index"
 name = "pepeeltoro41/ui-labs"
 version = "2.4.2"
+
+["0.3.0 roblox"]
+description = "The state engine of VideState for Vide: rules, handlers, state transitions, debugging, and testing tools."
+download = "https://cdn.emberpm.dev/videstate/engine/0.3.0.tar.gz"
+homepage = "https://idemandsky.github.io/VideState/"
+logo = "https://cdn.emberpm.dev/videstate/engine/0.3.0.logo.png"
+name = "videstate/engine"
+published_at = "2026-12-02T22:00:01Z"
+published_by = "iDemandSky"
+repository = "https://github.com/iDemandSky/VideState"
+sha256 = "79923a790df6a5f524383dda2c574bd3d8855e0d1983cdad059d868cd524c9e7"
+size = 67494
+target = "roblox"
+type = "roblox"
+version = "0.3.0"
+
+["0.3.0 roblox".dependencies.Core]
+name = "videstate/core"
+version = "^0.2.0"
+
+["0.3.0 roblox".dependencies.Schemas]
+name = "videstate/schemas"
+version = "^0.3.0"
+
+["0.3.0 roblox".dependencies.Vide]
+index = "https://github.com/UpliftGames/wally-index"
+name = "centau/vide"
+version = "0.4.1"
+
+["0.3.0 roblox".dev-dependencies.ui-labs]
+index = "https://github.com/UpliftGames/wally-index"
+name = "pepeeltoro41/ui-labs"
+version = "2.4.2"
