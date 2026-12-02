@@ -45,3 +45,23 @@ version = "0.2.0"
 index = "https://github.com/UpliftGames/wally-index"
 name = "centau/vide"
 version = "0.4.1"
+
+["0.3.0 roblox"]
+description = "The data type schemas of VideState: validated builders for booleans, numbers, strings, enums, records, and the Roblox types that a UI property uses."
+download = "https://cdn.emberpm.dev/videstate/schemas/0.3.0.tar.gz"
+homepage = "https://idemandsky.github.io/VideState/"
+logo = "https://cdn.emberpm.dev/videstate/schemas/0.3.0.logo.png"
+name = "videstate/schemas"
+published_at = "2026-12-02T21:58:51Z"
+published_by = "iDemandSky"
+repository = "https://github.com/iDemandSky/VideState"
+sha256 = "e2682a180d8471a3a48cc805c1c12b059d4b4bd69a72d95aea9cc06e9d3c89cc"
+size = 25492
+target = "roblox"
+type = "roblox"
+version = "0.3.0"
+
+["0.3.0 roblox".dependencies.Vide]
+index = "https://github.com/UpliftGames/wally-index"
+name = "centau/vide"
+version = "0.4.1"
