@@ -27,3 +27,7 @@ size = 31531
 target = "roblox"
 type = "roblox"
 version = "0.2.0"
+
+[meta]
+deprecated = "Merged into idemandsky/videstate in 0.9.1 and no longer released. Install idemandsky/videstate instead; the API is the same."
+replacement = "idemandsky/videstate"
