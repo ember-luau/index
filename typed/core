@@ -23,6 +23,27 @@ run_attempt = 2
 run_id = "44041714442"
 workflow = ".github/workflows/publish.yaml"
 
+["0.10.1 luau"]
+description = "luau runtime type validation library"
+download = "https://cdn.emberpm.dev/typed/core/0.10.1.tar.gz"
+name = "typed/core"
+published_at = "2026-12-04T23:55:45Z"
+published_by = "metamethods"
+repository = "https://github.com/metamethods/typed"
+sha256 = "1804657617b9dd28e9a851a9932c1f6954e1643f08d044c5bf3de7ff1fea5c31"
+size = 4893
+target = "luau"
+type = "luau"
+version = "0.10.1"
+
+["0.10.1 luau".dev-dependencies.engine]
+name = "typed/engine"
+version = "^0.1.0"
+
+["0.10.1 luau".peer-dependencies.engine]
+name = "typed/engine"
+version = "^0.1.0"
+
 ["0.9.1 luau"]
 description = "luau runtime type validation library"
 download = "https://cdn.emberpm.dev/typed/core/0.9.1.tar.gz"
