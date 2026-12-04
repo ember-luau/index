@@ -65,3 +65,7 @@ version = "0.3.0"
 index = "https://github.com/UpliftGames/wally-index"
 name = "centau/vide"
 version = "0.4.1"
+
+[meta]
+deprecated = "Merged into idemandsky/videstate in 0.9.1 and no longer released. Install idemandsky/videstate instead; the API is the same."
+replacement = "idemandsky/videstate"
