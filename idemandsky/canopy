@@ -1,0 +1,17 @@
+["0.1.0 roblox"]
+description = "A hierarchical state machine for Roblox (luau): nested states, timed states, and events that pass outwards from the innermost state."
+download = "https://cdn.emberpm.dev/idemandsky/canopy/0.1.0.tar.gz"
+name = "idemandsky/canopy"
+published_at = "2026-12-06T00:49:42Z"
+published_by = "iDemandSky"
+repository = "https://github.com/iDemandSky/Canopy"
+sha256 = "c3b3acf9b7e4c049d02db2ae3d31f7f8f424031c80afbd9ed3a0fef604071d86"
+size = 25990
+target = "roblox"
+type = "roblox"
+version = "0.1.0"
+
+["0.1.0 roblox".dev-dependencies.ui-labs]
+index = "https://github.com/UpliftGames/wally-index"
+name = "pepeeltoro41/ui-labs"
+version = "^"
