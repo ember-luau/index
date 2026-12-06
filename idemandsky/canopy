@@ -37,7 +37,7 @@ version = "^"
 ["0.2.1 roblox"]
 description = "A hierarchical state machine for Roblox (luau): nested states, timed states, and events that pass outwards from the innermost state."
 download = "https://cdn.emberpm.dev/idemandsky/canopy/0.2.1.tar.gz"
-logo = "https://cdn.emberpm.dev/idemandsky/canopy/0.2.1.logo.7a9a5b49137a507a.png"
+logo = "https://cdn.emberpm.dev/idemandsky/canopy/0.2.1.logo.41253aa989d0f3c3.png"
 name = "idemandsky/canopy"
 published_at = "2026-12-06T11:49:15Z"
 published_by = "iDemandSky"
