@@ -80,3 +80,27 @@ version = "^0.11.0"
 index = "https://github.com/UpliftGames/wally-index"
 name = "pepeeltoro41/replecs"
 version = "0.4.0-rc.5"
+
+["0.4.0 roblox-alloy"]
+description = "A typed ECS for Alloy over jecs: components, queries, systems in phases, a scheduler, and replication with player filters"
+download = "https://cdn.emberpm.dev/alloy/lattice/0.4.0.tar.gz"
+language = "alloy"
+name = "alloy/lattice"
+published_at = "2026-12-07T20:46:44Z"
+published_by = "savruun"
+repository = "https://github.com/alloy-luau/packages"
+sha256 = "b629302923b0cf57c55174795ac7e35da38caf16afffc80b3e256bf2ba786c19"
+size = 125481
+target = "roblox"
+type = "roblox"
+version = "0.4.0"
+
+["0.4.0 roblox-alloy".dependencies.jecs]
+index = "https://github.com/UpliftGames/wally-index"
+name = "ukendio/jecs"
+version = "^0.11.0"
+
+["0.4.0 roblox-alloy".dependencies.replecs]
+index = "https://github.com/UpliftGames/wally-index"
+name = "pepeeltoro41/replecs"
+version = "0.4.0-rc.5"
