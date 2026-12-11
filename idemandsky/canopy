@@ -52,3 +52,21 @@ version = "0.2.1"
 index = "https://github.com/UpliftGames/wally-index"
 name = "pepeeltoro41/ui-labs"
 version = "^"
+
+["0.3.0 roblox"]
+description = "A hierarchical state machine for Roblox (luau): nested states, timed states, and events that pass outwards from the innermost state."
+download = "https://cdn.emberpm.dev/idemandsky/canopy/0.3.0.tar.gz"
+name = "idemandsky/canopy"
+published_at = "2026-12-11T19:47:36Z"
+published_by = "iDemandSky"
+repository = "https://github.com/iDemandSky/Canopy"
+sha256 = "16ce05c9e202c6a50a39597cff506cd8b7986baebce460614f84ae7ea82d0510"
+size = 37039
+target = "roblox"
+type = "roblox"
+version = "0.3.0"
+
+["0.3.0 roblox".dev-dependencies.ui-labs]
+index = "https://github.com/UpliftGames/wally-index"
+name = "pepeeltoro41/ui-labs"
+version = "^"
