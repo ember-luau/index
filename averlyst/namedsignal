@@ -1,0 +1,13 @@
+["2.3.6 roblox"]
+description = "A signal implementation with a nice balance of ergonomics, performance, and features."
+download = "https://cdn.emberpm.dev/averlyst/namedsignal/2.3.6.tar.gz"
+homepage = "https://docs.averlyst.dev/NamedSignal/"
+name = "averlyst/namedsignal"
+published_at = "2026-12-14T15:39:25Z"
+published_by = "averlyst"
+repository = "https://github.com/averlyst/NamedSignal"
+sha256 = "fdbc455bb316d89ab6364f9e51077b5546161559adb25beeee3c7fe85a1f8351"
+size = 10053
+target = "roblox"
+type = "roblox"
+version = "2.3.6"
