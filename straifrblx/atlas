@@ -1,0 +1,21 @@
+["0.1.0 roblox"]
+description = "Typed icon sets and sprite sheets for Roblox UI."
+download = "https://cdn.emberpm.dev/straifrblx/atlas/0.1.0.tar.gz"
+name = "straifrblx/atlas"
+published_at = "2026-12-24T22:38:07Z"
+published_by = "StraiFRBLX"
+repository = "https://github.com/StraiFRBLX/atlas"
+sha256 = "00fb4f56ebf0e2a843af8b733bb096c77caa7dc6780c2838651b6af20e0db89a"
+size = 378963
+target = "roblox"
+type = "roblox"
+version = "0.1.0"
+
+["0.1.0 roblox".provenance]
+commit = "3596f1bf88e1bb05040c0ba05a4d771bb74a5149f3f03e8a6fe5724d07fbbc97"
+digest = "sha256:00fb4f56ebf0e2a843af8b733bb096c77caa7dc6780c2838651b6af20e0db89a"
+ref = "refs/tags/v0.1.0"
+repository = "StraiFRBLX/atlas"
+run_attempt = 2
+run_id = "51679382501"
+workflow = ".github/workflows/release.yml"
