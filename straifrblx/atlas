@@ -19,3 +19,25 @@ repository = "StraiFRBLX/atlas"
 run_attempt = 2
 run_id = "51679382501"
 workflow = ".github/workflows/release.yml"
+
+["0.2.0 roblox"]
+description = "Access thousands of free and open-source UI icons in Roblox, right from a single package."
+download = "https://cdn.emberpm.dev/straifrblx/atlas/0.2.0.tar.gz"
+name = "straifrblx/atlas"
+published_at = "2026-12-25T16:40:28Z"
+published_by = "StraiFRBLX"
+repository = "https://github.com/StraiFRBLX/atlas"
+sha256 = "e181ae15ec380d4182a56b92fd2c97f8c76c396307d30c341c753d8041a466c3"
+size = 661052
+target = "roblox"
+type = "roblox"
+version = "0.2.0"
+
+["0.2.0 roblox".provenance]
+commit = "635ca32f743f3640d2baf770e576617b219eb3001803d666ebf92b35c5887b8d"
+digest = "sha256:e181ae15ec380d4182a56b92fd2c97f8c76c396307d30c341c753d8041a466c3"
+ref = "refs/tags/v0.2.0"
+repository = "StraiFRBLX/atlas"
+run_attempt = 1
+run_id = "51816001169"
+workflow = ".github/workflows/release.yml"
